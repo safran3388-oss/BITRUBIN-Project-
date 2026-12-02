@@ -45,7 +45,7 @@
 <header><div class="wrap nav">
   <a class="brand" href="#top"><span class="mark" aria-label="BITRUBIN symbol"><span class="currency-letter r-symbol">R<i class="bar bar-one"></i><i class="bar bar-two"></i></span></span><span>BITRUBIN</span></a>
   <nav aria-label="Main navigation">
-    <a href="#burn" data-en="Bitcoin Burn" data-de="Bitcoin Burn">Bitcoin Burn</a><a href="#developers" data-en="Developers" data-de="Developers">Developers</a><a href="#concept" data-en="Concept" data-de="Konzept">Concept</a><a href="#system" data-en="System" data-de="System">System</a><a href="#tokens" data-en="BRBN & Pearls" data-de="BRBN & Pearls">BRBN & Pearls</a><a href="#whitepaper" data-en="Whitepaper" data-de="Whitepaper">Whitepaper</a><a href="#status" data-en="Status" data-de="Status">Status</a>
+    <a href="#quantum" data-en="Quantum Security" data-de="Quantum-Sicherheit">Quantum Security</a><a href="#burn" data-en="Bitcoin Burn" data-de="Bitcoin Burn">Bitcoin Burn</a><a href="#developers" data-en="Developers" data-de="Developers">Developers</a><a href="#concept" data-en="Concept" data-de="Konzept">Concept</a><a href="#system" data-en="System" data-de="System">System</a><a href="#tokens" data-en="BRBN & Pearls" data-de="BRBN & Pearls">BRBN & Pearls</a><a href="#whitepaper" data-en="Whitepaper" data-de="Whitepaper">Whitepaper</a><a href="#status" data-en="Status" data-de="Status">Status</a>
   </nav>
   <div class="lang-switch" aria-label="Language"><button type="button" aria-pressed="true" disabled>EN</button></div>
 </div></header>
@@ -54,7 +54,7 @@
     <div class="eyebrow">BITCOIN BURN · OP_RETURN · DEVELOPER TAKEOVER</div>
     <h1>BIT<span>RUBIN</span></h1>
     <p class="lead"><strong>Burn Bitcoin. Create BITRUBIN.</strong><br>A proposed Bitcoin burn-based protocol: qualifying positive-value OP_RETURN outputs are intended to trigger BRBN and Rubini issuance. One blockchain: Bitcoin.</p>
-    <div class="actions"><a class="btn" href="WHITEPAPER_EN_v2.4.md" data-en="English whitepaper" data-de="Englisches Whitepaper">English whitepaper</a><a class="btn secondary" href="#developers">Developers wanted</a></div>
+    <div class="actions"><a class="btn" href="WHITEPAPER_EN_v2.5.md" data-en="English whitepaper v2.5" data-de="Englisches Whitepaper">English whitepaper</a><a class="btn secondary" href="#developers">Developers wanted</a></div>
     <div class="notice"><strong data-en="Important notice:" data-de="Wichtiger Hinweis:">Important notice:</strong> <span data-en="BITRUBIN is in the research and prototype phase and is not production-ready. Acceptance and relay of positive-value OP_RETURN outputs have not yet been demonstrated on Signet." data-de="BITRUBIN befindet sich in der Forschungs- und Prototypenphase und ist nicht produktionsreif. Die Annahme und Weiterleitung positiver OP_RETURN-Ausgaben ist auf Signet noch nicht nachgewiesen.">BITRUBIN is in the research and prototype phase and is not production-ready. Acceptance and relay of positive-value OP_RETURN outputs have not yet been demonstrated on Signet.</span></div>
   </div><div class="coin-wrap" aria-label="BITRUBIN and BITPEARL symbols"><div class="coin-pair">
     <div class="coin"><b class="currency-letter r-symbol">R<i class="bar bar-one"></i><i class="bar bar-two"></i></b><small>BITRUBIN · BRBN</small></div><div class="coin"><b class="currency-letter p-symbol">P<i class="bar bar-one"></i><i class="bar bar-two"></i></b><small>BITPEARL · BPRL</small></div>
@@ -105,6 +105,18 @@
     </div>
   </div></section>
 
+  <section id="quantum"><div class="wrap"><div class="eyebrow">QUANTUM MAXIMUM · SECURITY ARCHITECTURE</div>
+    <h2>Layered security. Bitcoin remains the foundation.</h2>
+    <p class="sub">BITRUBIN's maximum-security direction adds independent node comparison, transaction-integrity controls, software supply-chain safeguards and post-quantum readiness. It does not create a second blockchain or change any BRBN or BPRL monetary rule.</p>
+    <div class="cards">
+      <article class="card"><div class="num">01 / NODE INTEGRITY</div><h3>Two independent Bitcoin Core nodes</h3><p>Each participant's own full node is the primary validation base. A separately operated node provides an additional comparison and raises alerts on discrepancies. It does not override Bitcoin consensus.</p></article>
+      <article class="card"><div class="num">02 / CRYPTOGRAPHIC AGILITY</div><h3>Post-quantum readiness</h3><p>Evaluate standardized ML-DSA and SLH-DSA for internal software/release signatures. These are candidates for review, not implemented features, and do not make Bitcoin transactions quantum-resistant.</p></article>
+      <article class="card"><div class="num">03 / MONITORING</div><h3>BITRUBIN Quantum Shield</h3><p>A proposed monitoring module to track cryptographic developments, check integrity, detect discrepancies and alert CORE. It cannot issue or change BRBN/BPRL.</p></article>
+    </div>
+    <div class="notice"><strong>Implementation status:</strong> The Quantum Maximum architecture is a development requirement, not a claim that post-quantum signatures, Quantum Shield, signed releases or reproducible builds are already implemented. Bitcoin remains subject to its own active consensus rules. A compromised Bitcoin consensus cannot be repaired by BITRUBIN.</div>
+    <p style="margin-top:18px"><a href="QUANTUM_SECURITY.md">Read the Quantum Maximum security specification →</a></p>
+  </div></section>
+
   <section id="system"><div class="wrap"><div class="eyebrow" data-en="Technical approach" data-de="Technischer Ansatz">Technical approach</div>
     <h2 data-en="No second blockchain." data-de="Keine zweite Blockchain.">No second blockchain.</h2>
     <p class="sub" data-en="Bitcoin determines which blocks and transactions belong to the valid Bitcoin chain. BITRUBIN CORE is intended to verify this data independently and apply the defined BRBN and Pearls rules. It does not replace Bitcoin consensus." data-de="Bitcoin entscheidet, welche Blöcke und Transaktionen zur gültigen Bitcoin-Kette gehören. BITRUBIN CORE soll diese Daten unabhängig prüfen und die festgelegten BRBN- und Pearls-Regeln darauf anwenden. Es ersetzt nicht den Bitcoin-Konsens.">Bitcoin determines which blocks and transactions belong to the valid Bitcoin chain. BITRUBIN CORE is intended to verify this data independently and apply the defined BRBN and Pearls rules. It does not replace Bitcoin consensus.</p>
@@ -126,10 +138,10 @@
 
   <section id="whitepaper"><div class="wrap"><div class="eyebrow" data-en="Documentation" data-de="Dokumentation">Documentation</div>
     <h2 data-en="Whitepapers" data-de="Whitepaper">Whitepapers</h2>
-    <p class="sub" data-en="The whitepapers are project documents and must be checked against the latest fixed BRBN and BPRL rules before implementation. The current project direction specifies 38 decimal places and no halving." data-de="Die Dokumente v2.2 und v2.3 bleiben als historische Entwürfe erhalten. Die Whitepaper v2.4 beschreiben die aktuelle proportionale BPRL-Regel ohne Halving.">The v2.2 and v2.3 documents are retained as historical drafts. The v2.4 whitepapers describe the current proportional BPRL rule with no halving.</p>
+    <p class="sub" data-en="The whitepapers are project documents and must be checked against the latest fixed BRBN and BPRL rules before implementation. The current project direction specifies 38 decimal places and no halving." data-de="Die Dokumente v2.2 und v2.3 bleiben als historische Entwürfe erhalten. Die Whitepaper v2.4 beschreiben die aktuelle proportionale BPRL-Regel ohne Halving.">Versions 2.2, 2.3 and 2.4 are retained as historical drafts. Version 2.5 adds the Quantum Maximum security architecture while preserving the BRBN and BPRL rules.</p>
     <div class="docs">
-      <article class="doc"><h3 data-en="Whitepaper v2.4 · English" data-de="Whitepaper v2.4 · Englisch">Whitepaper v2.4 · English</h3><p data-en="Current project rules: proportional Pearls, no halving." data-de="Aktueller Projektstand: proportionale Pearls, kein Halving.">Current aligned project proposal.</p><a href="WHITEPAPER_EN_v2.4.md" data-en="Open English whitepaper v2.4 →" data-de="Englisches Whitepaper öffnen →">Open English whitepaper →</a></article>
-      <article class="doc"><h3 data-en="Whitepaper v2.4 · Deutsch" data-de="Whitepaper v2.4 · Deutsch">Whitepaper v2.3 · Deutsch</h3><p data-en="Current aligned project proposal." data-de="Aktueller, abgestimmter Projektentwurf.">Current aligned project proposal.</p><a href="WHITEPAPER_DE_v2.4.md" data-en="Deutsches Whitepaper v2.4 öffnen →" data-de="Deutschen Entwurf öffnen →">Deutsches Whitepaper öffnen →</a></article>
+      <article class="doc"><h3 data-en="Whitepaper v2.5 · English" data-de="Whitepaper v2.4 · Englisch">Whitepaper v2.4 · English</h3><p data-en="Current project rules plus Quantum Maximum security architecture; no change to monetary rules." data-de="Aktueller Projektstand: proportionale Pearls, kein Halving.">Current aligned project proposal with Quantum Maximum security architecture.</p><a href="WHITEPAPER_EN_v2.5.md" data-en="Open English whitepaper v2.4 →" data-de="Englisches Whitepaper öffnen →">Open English whitepaper →</a></article>
+      <article class="doc"><h3 data-en="Whitepaper v2.5 · Deutsch" data-de="Whitepaper v2.4 · Deutsch">Whitepaper v2.3 · Deutsch</h3><p data-en="Current aligned project proposal." data-de="Aktueller, abgestimmter Projektentwurf.">Current aligned project proposal.</p><a href="WHITEPAPER_DE_v2.5.md" data-en="Deutsches Whitepaper v2.4 öffnen →" data-de="Deutschen Entwurf öffnen →">Deutsches Whitepaper öffnen →</a></article>
     </div>
   </div></section>
 
